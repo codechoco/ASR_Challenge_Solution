@@ -1,0 +1,20 @@
+audio_000001.wav|ingagi ihagaze yonyine ingagi ni nziza cyane kuko zikurura abakerarugendo bakazana amadolari mu gihugu cyacu
+audio_000002.wav|ubuvuzi bwa kinyarwanda burakoreshwa cyane mu gihugu hose bufasha abantu benshi
+audio_000003.wav|amazi ni ingoro y'ubuzima bw'umuntu wese kandi adafatwa nk'akarengane
+audio_000004.wav|ubuhinzi n'ubworozi ni yo mbaraga za kinyarwanda zigira ingaruka ku buzima bw'abarundi
+audio_000005.wav|umuryango w'abanyarwanda uri hejuru y'ibindi byose kandi ufite agaciro kanini
+audio_000006.wav|ishuri rikomeza kuzamuka mu rwego rw'uburezi ndetse n'ubumenyingiro
+audio_000007.wav|imikore n'imigenzo by'abanyarwanda birakomeze bigira icyo bigira mu muco w'igihugu
+audio_000008.wav|ubukungu bw'igihugu burakura buhuse muri iki gihe bwerekeza mu majyambere
+audio_000009.wav|amajyambere y'ubucuruzi mu Rwanda yarakwiye kandi yongera umusaruro
+audio_000010.wav|ubukungu bw'igihugu bushingiye ku buhinzi n'ubworozi bigira ingaruka nziza
+audio_000011.wav|imirire myiza ifasha umubiri kuba ugize umwete ndetse n'ubwoba
+audio_000012.wav|ubwitonzi bw'igihugu ni ingoro y'amajyambere yacyo kandi bifite agaciro
+audio_000013.wav|ubuvuzi bw'imitima buri gukora imikoro myinshi bigamije kubungabunga ubuzima
+audio_000014.wav|imyaka y'ubukure bw'igihugu irakomeze igira icyo isobanura mu buzima
+audio_000015.wav|ubwoba bw'ibyorezo by'ubuzima burakendeye ku buzima bw'abarundi bose
+audio_000016.wav|imikoreshereze y'ikoranabuhanga rishingiye ku buzima bifasha mu majyambere
+audio_000017.wav|ubumwe bw'abarundi n'abanyarwanda ni ngufi kandi bifite intego imwe
+audio_000018.wav|amajyambere y'ubuhinzi mu Rwanda yarakwiye cyane bigira ingaruka
+audio_000019.wav|ubwoba bw'ibiza by'ikirere birakomeze bigira icyo bivuze mu buzima
+audio_000020.wav|imiryango ikora imikorere myiza mu buzima busanzwe ifasha abaturage
